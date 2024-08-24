@@ -153,4 +153,4 @@ None
 <p><code>{   &quot;categories&quot;: [     {       &quot;category_id&quot; : 1,       &quot;name&quot; &quot;카테고리 이름&quot;     },     {       &quot;category_id&quot; : 2,       &quot;name&quot; : &quot;카테고리 이름&quot;     }   ] }</code>
 400 Request Invalid
 None | None |  |  |</p>
-<!-- notionvc: d6a98331-d8fd-4dc5-8494-212ace545354 -->
+<!-- notionvc: 2344f7a9-d954-494c-95b3-da028bc3a5b9 -->
